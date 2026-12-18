@@ -1,17 +1,61 @@
-# Web-Calculator
+# Web Calculator
 
-The Web Calculator is a simple and user-friendly web application developed using HTML, CSS, and JavaScript. 
-It performs basic arithmetic operations such as addition, subtraction, multiplication, and division. 
-The project provides an interactive interface with buttons for numbers and operators. 
-JavaScript is used to handle calculations and display the results instantly. 
-This project helps to understand the fundamentals of web development, including DOM manipulation, event handling, and responsive UI design.
+## Project Overview
 
-Technologies Used:
+The Web Calculator is a simple and user-friendly web application developed to perform basic mathematical calculations. It provides an easy-to-use interface for performing arithmetic operations.
 
-HTML – Structure of the calculator
-CSS – Styling and layout
-JavaScript – Calculation logic and functionality
+## Features
 
-Project Objective:
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Clear button
+- User-friendly interface
+- Responsive design
 
-To develop an efficient and interactive online calculator that performs mathematical operations accurately and improves basic web development skills.
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+## Project Structure
+
+```text
+Web-Calculator/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── .gitignore
+```
+
+## How to Run
+
+1. Download or clone the repository.
+2. Open the project folder.
+3. Open `index.html` in any web browser.
+4. Start performing calculations.
+
+## Screenshots
+
+Add your calculator application screenshots here.
+
+## Future Enhancements
+
+- Add scientific calculator functions.
+- Improve responsive design.
+- Add calculation history.
+- Improve user interface.
+
+## Conclusion
+
+The Web Calculator is a simple web-based application that helps users perform basic mathematical calculations easily. This project demonstrates the use of HTML, CSS, and JavaScript in web development.
+
+## Author
+
+**Project Name:** Web Calculator
+
+**Purpose:** Academic Project
